@@ -3,9 +3,6 @@
 ### 🔭 Current workload
 I'm working on a few projects, including a **Web Attack Detector** and a distributed **Mandelbrot Set** calculator that runs across multiple machines.
 
-### 🌱 What I'm learning
-Cyber security, from web application security to penetration testing.
-
 ### 🛠️ Technical skills
 - **Programming languages:** Python, Java, C#, JavaScript, SQL
 - **Frontend:** React.js, HTML, CSS, Tailwind CSS
