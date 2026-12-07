@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**ViolCode/ViolCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔭 Current workload
+I'm working on a few projects, including a **Web Attack Detector** and a distributed **Mandelbrot Set** calculator that runs across multiple machines.
 
-Here are some ideas to get you started:
+### 🌱 What I'm learning
+Cyber security, from web application security to penetration testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical skills
+- **Programming languages:** Python, Java, C#, JavaScript, SQL
+- **Frontend:** React.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, ASP.NET Core (Razor Pages, Identity), FastAPI, REST APIs
+- **Databases:** PostgreSQL, SQL Server, MySQL
+- **DevOps & tools:** Docker, Git, GitHub, GitLab, CI/CD, Virtual Machines
+- **Security:** web application security (SQL injection, XSS, CSRF, path traversal, command injection), penetration testing, network scanning and segmentation, VPN / secure remote access (OpenVPN), WAF
+- **Design:** Figma
+
+### ⚡ Fun fact
+I love animals and have two chinchillas 🐭
